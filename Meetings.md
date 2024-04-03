@@ -1,6 +1,6 @@
 **Track Meeting Notes and Actions**
 
-### Table of Contents:
+# Table of Contents:
 1. [Weekly Meetings](#weekly-meetings)
 1. [Lab Group Meetings](#lab-group-meetings)
 
