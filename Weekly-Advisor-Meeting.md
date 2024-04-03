@@ -1,1 +1,0 @@
-First meeting was on 2 April, 2024.
